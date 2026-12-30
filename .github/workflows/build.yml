@@ -13,6 +13,7 @@ permissions:
   packages: write
 jobs:
   Build:
+    name: Build
     runs-on: ubuntu-latest
     timeout-minutes: 2
     outputs:
@@ -39,7 +40,7 @@ jobs:
       - name: build time 
         uses: docker/build-push-action@v6 
         with: 
-          context: .
+          context: App
           load: true 
           push: false 
           tags: ${{steps.img_tag.outputs.tags}}
