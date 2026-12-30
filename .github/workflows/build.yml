@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'App/**'
-      - 'build.yml'
+      - '.github/workflows/build.yml'
 
 permissions:
   contents: read
@@ -36,7 +36,7 @@ jobs:
               type=sha,format=long 
               type=raw,value=latest 
         
-        # This build and package the image 
+     
       - name: build time 
         uses: docker/build-push-action@v6 
         with: 
