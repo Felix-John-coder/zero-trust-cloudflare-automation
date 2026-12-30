@@ -15,7 +15,7 @@ jobs:
   Build:
     name: Build
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 10
     outputs:
         tags: ${{ steps.saved.outputs.outputTag }}
     steps:
