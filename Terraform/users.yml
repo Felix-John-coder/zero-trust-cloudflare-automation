@@ -1,0 +1,17 @@
+version: "1.0"
+employees:
+  - employee_id: EMP-001
+    name: Felix John
+    email: aghedofelix13@gmail.com
+    status: active
+    groups: [Engineering]
+    onboarding_date: "2026-12-01"
+    offboarding_date: null
+
+  - employee_id: EMP-002
+    name: Jane Doe
+    email: jane.doe@example.com
+    status: active #offboarded
+    groups: [security]
+    onboarding_date: "2026-09-01"
+    offboarding_date: "2026-12-20"
